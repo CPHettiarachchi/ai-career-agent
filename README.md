@@ -6,7 +6,7 @@
 
 ## Demo
 
-[![YouTube Short](https://img.shields.io/badge/Demo-YouTube%20Short-red?logo=youtube)](YOUR_YOUTUBE_LINK_HERE)
+[![YouTube Short](https://img.shields.io/badge/Demo-YouTube%20Short-red?logo=youtube)](https://youtube.com/shorts/BkzDg6xnz9Y?feature=share)
 [![Python](https://img.shields.io/badge/Python-3.9+-blue?logo=python)](https://python.org)
 [![Streamlit](https://img.shields.io/badge/UI-Streamlit-ff4b4b?logo=streamlit)](https://streamlit.io)
 [![Groq](https://img.shields.io/badge/AI-Groq%20LLaMA%203.3-orange)](https://console.groq.com)
